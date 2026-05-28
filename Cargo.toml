@@ -1,0 +1,9 @@
+[package]
+name = "prob-physics"
+version = "0.1.0"
+edition = "2021"
+description = "Probabilistic physics library — distributions, chunks, self-wiring rules"
+
+[dependencies]
+
+[dev-dependencies]
